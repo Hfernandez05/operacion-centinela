@@ -1,0 +1,18 @@
+# Datos originales (no se publican ver README para ubicarlos en datos/)
+datos/
+*.csv
+
+# Salidas regenerables con `python -m src.pipeline`
+salidas/*
+!salidas/.gitkeep
+
+# Entornos virtuales de Python
+venv/
+.venv/
+env/
+
+# Archivos temporales de Python y pruebas
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
