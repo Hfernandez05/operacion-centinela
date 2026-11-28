@@ -153,7 +153,7 @@ jupyter notebook notebooks/                 # inspección, pruebas y resultados 
 ## 10. Uso de IA
 
 Se usó Claude (Anthropic) como asistente para:
-- redactar código src, la presentación y la documentación.
+- redactar notebooks, la presentación y la documentación.
 
 Cómo se validó:
 - cada decisión se probó con los datos completos (notebooks 01 y 02);
